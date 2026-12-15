@@ -1,0 +1,5 @@
+# Static qgis2web map export: no build step is needed.
+# The site files live in the exported folder, which is published as-is.
+[build]
+  command = ""
+  publish = "qgis2web_2026_12_15-14_20_44_620772"
